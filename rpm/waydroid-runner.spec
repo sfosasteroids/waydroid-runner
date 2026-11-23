@@ -5,15 +5,16 @@ Name:       waydroid-runner
 %{!?qtc_make:%define qtc_make make}
 %{?qtc_builddir:%define _builddir %qtc_builddir}
 Summary:    Waydroid session wrapper
-Version:    0.8.0
+Version:    0.9.0
 Release:    1
 Group:      Qt/Qt
 License:    BSD-3
 URL:        https://github.com/sailfishos-sony-pdx246/waydroid-runner
 Source0:    %{name}-%{version}.tar.bz2
 Requires:   sailfishsilica-qt5 >= 0.10.9
-# id.waydro.Initializer.Remove (Settings > Apps > Waydroid: Remove Android)
-Requires:   waydroid >= 1.6.3-9
+# id.waydro.Initializer.Remove (Settings > Apps > Waydroid: Remove Android),
+# session start --multi-windows (per-app windows)
+Requires:   waydroid >= 1.6.3-10.asteroids7
 # invoker and booster-generic start the background instance
 Requires:   mapplauncherd
 # Settings > Apps > Waydroid
@@ -26,11 +27,14 @@ BuildRequires:  pkgconfig(Qt5Compositor) >= 5.6.0
 BuildRequires:  pkgconfig(Qt5Svg)
 BuildRequires:  pkgconfig(Qt5DBus)
 BuildRequires:  pkgconfig(mlite5)
+BuildRequires:  pkgconfig(wayland-client)
 BuildRequires:  qt5-qttools-linguist
 
 %description
 Wrapper for running Waydroid session on Sailfish. Closing its window
 keeps Android running in the background; the launcher shows it again.
+On a compositor with alien_manager (lipstick) every Android app opens
+in a window of its own, with its own entry in the app switcher; otherwise
 Android apps' launchers and notification taps open them in its window.
 Settings > Apps > Waydroid sets whether closing the window stops Android,
 and removes Android with its apps and data, which frees its space.
