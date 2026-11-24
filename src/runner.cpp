@@ -44,11 +44,32 @@
 
 #include <iostream>
 
+#include <csignal>
+#include <sys/prctl.h>
+
 #include <QDebug>
 
 #ifndef WAYDROID_PATH
 #define WAYDROID_PATH "/usr/bin/waydroid"
 #endif
+
+// The Android session goes with the runner: when the runner ends without
+// stopping it (the compositor restarted, a crash), the session gets
+// SIGTERM, on which it stops Android, instead of staying without its
+// display and keeping a new runner from starting one
+namespace {
+class SessionProcess : public QProcess
+{
+public:
+  explicit SessionProcess(QObject *parent) : QProcess(parent) {}
+
+protected:
+  void setupChildProcess() override
+  {
+    prctl(PR_SET_PDEATHSIG, SIGTERM);
+  }
+};
+}
 
 Runner::Runner(QString wayland_socket, bool appWindows, QObject *parent):
   QObject(parent),
@@ -62,7 +83,7 @@ Runner::Runner(QString wayland_socket, bool appWindows, QObject *parent):
   env.insert("WAYLAND_DISPLAY", wayland_socket);
 
   // prepare processes
-  m_process_session = new QProcess(this);
+  m_process_session = new SessionProcess(this);
   m_process_session->setProcessEnvironment(env);
 
   connect(m_process_session, &QProcess::errorOccurred, this, &Runner::onError);
