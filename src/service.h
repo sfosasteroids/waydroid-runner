@@ -98,6 +98,10 @@ public slots:
   Q_SCRIPTABLE void Hide();
   Q_SCRIPTABLE void Stop();
 
+private slots:
+  // The starting screen closes once the app's window is over it
+  void onActiveChanged();
+
 signals:
   Q_SCRIPTABLE void StateChanged(const QString &state);
   Q_SCRIPTABLE void OpenChanged(bool open);
@@ -118,6 +122,10 @@ protected:
   MDConfItem *m_close_action;
   QString     m_state;
   bool        m_open{false};
+  // Showing an app's starting screen while Android starts (Launch)
+  bool        m_starting{false};
+  bool        m_starting_launched{false};
+  bool        m_closing_starting_screen{false};
 };
 
 #endif // SERVICE_H
