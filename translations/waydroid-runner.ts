@@ -22,12 +22,17 @@
 <context>
     <name>MainPage</name>
     <message>
-        <location filename="../qml/MainPage.qml" line="95"/>
+        <location filename="../qml/MainPage.qml" line="104"/>
+        <source>Starting Android</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../qml/MainPage.qml" line="114"/>
         <source>Stop Waydroid Session</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../qml/MainPage.qml" line="95"/>
+        <location filename="../qml/MainPage.qml" line="114"/>
         <source>Start Waydroid Session</source>
         <translation type="unfinished"></translation>
     </message>
@@ -35,63 +40,63 @@
 <context>
     <name>Runner</name>
     <message>
-        <location filename="../src/runner.cpp" line="58"/>
+        <location filename="../src/runner.cpp" line="81"/>
         <source>Initializing</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../src/runner.cpp" line="123"/>
+        <location filename="../src/runner.cpp" line="147"/>
         <source>Session process not available, cannot start</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../src/runner.cpp" line="133"/>
+        <location filename="../src/runner.cpp" line="157"/>
         <source>Android is not set up yet</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../src/runner.cpp" line="142"/>
+        <location filename="../src/runner.cpp" line="166"/>
         <source>Android session started already. Stop that session and restart this application.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../src/runner.cpp" line="153"/>
+        <location filename="../src/runner.cpp" line="176"/>
         <source>Starting Android session</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../src/runner.cpp" line="165"/>
+        <location filename="../src/runner.cpp" line="188"/>
         <source>Stopping Android session</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../src/runner.cpp" line="227"/>
+        <location filename="../src/runner.cpp" line="283"/>
         <source>Unexpected Wayland display setting for running Android session. Stopping the execution.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../src/runner.cpp" line="238"/>
+        <location filename="../src/runner.cpp" line="294"/>
         <source>Android is running</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../src/runner.cpp" line="247"/>
+        <location filename="../src/runner.cpp" line="303"/>
         <source>Waiting for Android UI</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../src/runner.cpp" line="282"/>
+        <location filename="../src/runner.cpp" line="338"/>
         <source>Android session crashed</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../src/runner.cpp" line="285"/>
+        <location filename="../src/runner.cpp" line="341"/>
         <source>Android session finished with the exit code %1</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../src/runner.cpp" line="288"/>
-        <location filename="../src/runner.cpp" line="305"/>
+        <location filename="../src/runner.cpp" line="344"/>
+        <location filename="../src/runner.cpp" line="361"/>
         <source>Android session finished</source>
         <translation type="unfinished"></translation>
     </message>

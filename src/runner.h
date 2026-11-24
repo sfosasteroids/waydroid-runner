@@ -123,6 +123,10 @@ protected:
   void onStopFinished();
   void onFullUIFinished();
   void onCheckSession();
+  // Android has booted (the session's "Android with user 0 is ready", or
+  // sys.boot_completed): apps can be opened, the starting screen can go
+  void setAndroidReady();
+  void checkBooted();
   void onStdOut();
   void onStdErr();
   void launchPendingApp();
@@ -132,6 +136,7 @@ protected:
   QProcess   *m_process_fullui{nullptr};
   QProcess   *m_process_stop{nullptr};
   QProcess   *m_process_launch{nullptr};
+  QProcess   *m_process_boot{nullptr};
   QString     m_wayland_socket;
   bool        m_app_windows{false};
   QString     m_pending_app;
@@ -140,6 +145,9 @@ protected:
   // Apps can be launched: the session runs (per-app windows), or
   // show-full-ui has finished and Android's platform service answers
   bool        m_ui_ready{false};
+  // Android has booted in our session. The container and the session are
+  // RUNNING within a second of "session start", long before that.
+  bool        m_android_ready{false};
 
   QString     m_status;
   Status      m_status_code = Status::Idle;
