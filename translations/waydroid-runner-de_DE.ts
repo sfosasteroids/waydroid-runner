@@ -45,58 +45,59 @@
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../src/runner.cpp" line="147"/>
+        <location filename="../src/runner.cpp" line="160"/>
         <source>Session process not available, cannot start</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../src/runner.cpp" line="157"/>
+        <location filename="../src/runner.cpp" line="170"/>
         <source>Android is not set up yet</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../src/runner.cpp" line="166"/>
+        <location filename="../src/runner.cpp" line="179"/>
         <source>Android session started already. Stop that session and restart this application.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../src/runner.cpp" line="176"/>
+        <location filename="../src/runner.cpp" line="190"/>
+        <location filename="../src/runner.cpp" line="313"/>
         <source>Starting Android session</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../src/runner.cpp" line="188"/>
+        <location filename="../src/runner.cpp" line="202"/>
         <source>Stopping Android session</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../src/runner.cpp" line="283"/>
+        <location filename="../src/runner.cpp" line="297"/>
         <source>Unexpected Wayland display setting for running Android session. Stopping the execution.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../src/runner.cpp" line="294"/>
+        <location filename="../src/runner.cpp" line="321"/>
         <source>Android is running</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../src/runner.cpp" line="303"/>
+        <location filename="../src/runner.cpp" line="330"/>
         <source>Waiting for Android UI</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../src/runner.cpp" line="338"/>
+        <location filename="../src/runner.cpp" line="387"/>
         <source>Android session crashed</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../src/runner.cpp" line="341"/>
+        <location filename="../src/runner.cpp" line="390"/>
         <source>Android session finished with the exit code %1</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../src/runner.cpp" line="344"/>
-        <location filename="../src/runner.cpp" line="361"/>
+        <location filename="../src/runner.cpp" line="393"/>
+        <location filename="../src/runner.cpp" line="410"/>
         <source>Android session finished</source>
         <translation type="unfinished"></translation>
     </message>
